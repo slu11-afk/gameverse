@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GAMEVERSE</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080b17;color:white;font-family:Arial,sans-serif}
+header{padding:22px 7%;border-bottom:1px solid #27314b;color:#55e8ee;font-weight:bold;letter-spacing:3px}
+main{max-width:1000px;margin:auto;padding:60px 25px}
+h1{text-align:center;font-size:65px}
+h1 span{color:#9c7bff}
+p{text-align:center;color:#a5aec5}
+input{display:block;margin:30px auto;padding:16px;width:min(400px,100%);border-radius:12px;border:1px solid #55e8ee;background:#11182a;color:white}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.game{background:#151e34;border:1px solid #27314b;border-radius:15px;padding:25px;text-align:center}
+a{display:inline-block;background:#55e8ee;color:#080b17;text-decoration:none;padding:12px 20px;border-radius:8px;font-weight:bold}
+</style>
+</head>
+<body>
+<header>GAMEVERSE</header>
+<main>
+<h1>PLAY <span>BEYOND.</span></h1>
+<p>Your next favorite game is one click away.</p>
+<input id="search" placeholder="Search games..." oninput="filterGames()">
+<div class="games" id="games">
+<div class="game"><h2>🏃 Subway Surfers</h2><a href="https://poki.com/en/g/subway-surfers" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🏍️ Moto X3M</h2><a href="https://poki.com/en/g/moto-x3m" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🪝 Stickman Hook</h2><a href="https://poki.com/en/g/stickman-hook" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🚙 Drive Mad</h2><a href="https://poki.com/en/g/drive-mad" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🗿 Temple Run 2</h2><a href="https://poki.com/en/g/temple-run-2" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🎮 Browse Poki</h2><a href="https://poki.com/" target="_blank">EXPLORE</a></div>
+<div class="game"><h2>🧱 Bloxd.io</h2><a href="https://bloxd.io/" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>⚔️ 1v1.LOL</h2><a href="https://1v1.lol/" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🌍 Hole.io</h2><a href="https://poki.com/en/g/hole-io" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🧊 Snow Rider 3D</h2><a href="https://poki.com/en/g/snow-rider-3d" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🦖 Dino Game</h2><a href="https://chromedino.com/" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🚀 Space Waves</h2><a href="https://poki.com/en/g/space-waves" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🧗 Getting Over It</h2><a href="https://poki.com/en/g/getting-over-it" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🧍 Stickman Climb</h2><a href="https://poki.com/en/g/stickman-climb" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🚕 Drive Taxi</h2><a href="https://poki.com/en/g/taxi-driver" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🎨 Color Tunnel</h2><a href="https://poki.com/en/g/color-tunnel" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🧩 Woodoku</h2><a href="https://poki.com/en/g/woodoku" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🎳 Bowling Stars</h2><a href="https://poki.com/en/g/bowling-stars" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🏓 Table Tennis</h2><a href="https://poki.com/en/g/table-tennis-world-tour" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🧨 Bomb It</h2><a href="https://poki.com/en/g/bomb-it" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🐸 Frogger</h2><a href="https://www.coolmathgames.com/0-frogger" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>♟️ Chess</h2><a href="https://www.chess.com/play/computer" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🃏 Solitaire</h2><a href="https://poki.com/en/g/solitaire" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🎱 8 Ball Pool</h2><a href="https://poki.com/en/g/8-ball-pool" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🧠 Word Search</h2><a href="https://thewordsearch.com/" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🛩️ Airplane Chess</h2><a href="https://poki.com/" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🏰 Tower Defense</h2><a href="https://poki.com/en/tower-defense" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🐱 Cat Simulator</h2><a href="https://poki.com/en/cat" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🚜 Tractor Mania</h2><a href="https://poki.com/" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🎮 Venge.io</h2><a href="https://venge.io/" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🪂 Wings.io</h2><a href="https://wings.io/" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🟡 Pac-Man</h2><a href="https://www.google.com/logos/2010/pacman10-i.html" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🧱 Tetris</h2><a href="https://tetris.com/play-tetris" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🏹 Bowman</h2><a href="https://poki.com/en/archery" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🧊 Ice Dodo</h2><a href="https://icedodo.com/" target="_blank">PLAY NOW</a></div>
+<div class="game"><h2>🏁 Drift Hunters</h2><a href="https://www.drifthunters.com/" target="_blank">PLAY NOW</a></div>
+</div>
+</main>
+<script>
+function filterGames(){
+let q=document.getElementById('search').value.toLowerCase();
+document.querySelectorAll('.game').forEach(g=>{
+g.style.display=g.innerText.toLowerCase().includes(q)?'block':'none';
+});
+}
+</script>
+</body>
+</html>
